@@ -20,7 +20,7 @@ stimuli_path = base / "Hoerbeispiele"
 output_path = base / "Ergebnisse"
 
 # Ordnernamen der bereits erzeugten Hörbeispiele
-signalarten = ["Klavier", "Sprache_weiblich", "Perkussion"]
+signalarten = ["Trompete.wav", "Sprache_weiblich", "Percussions.wav"]
 clip_db = np.arange(0.25, 10, 0.25)
 pause = 0.7     # Pause zwischen den Signalen in Sekunden
 max_trials = 30
