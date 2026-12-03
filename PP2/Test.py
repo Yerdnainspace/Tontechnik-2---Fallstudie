@@ -13,7 +13,7 @@ base = Path(__file__).resolve().parent
 input_path = base / "Ergänzendes Material"
 output_path = base / "Hoerbeispiele"
 files = ["Trompete.wav", "Sprache_weiblich.wav", "Percussions.wav"]
-clip_db = [0.25, 0.5, 0.75, 1, 2, 4, 6, 8, 12, 16, 20, 24, 28, 32]
+clip_db = np.arange(0.25, 10, 0.25)
 duration = 3.0  # Sekunden
 start = 0.0     # Startzeit des Ausschnitts in Sekunden
 
