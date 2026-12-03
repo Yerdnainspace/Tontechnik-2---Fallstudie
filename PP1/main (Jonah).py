@@ -18,7 +18,7 @@ from scipy.signal import fftconvolve, resample
 
 projekt_ordner = Path(__file__).resolve().parent
 rir_datei = projekt_ordner / "RIR_C.wav"
-audio_ordner = projekt_ordner / "Ergänzendes Material"
+audio_ordner = projekt_ordner / "Ergänzendes_Material"
 
 raumvolumen = 6000                      # m³, gilt für RIR_C
 hoerabstaende = [5, 10, 15]                 # m, nur für die STI-Näherung
