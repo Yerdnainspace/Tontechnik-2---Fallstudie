@@ -10,7 +10,7 @@ import pyloudnorm as pyln
 # ============================================================
 
 base = Path(__file__).resolve().parent
-input_path = base / "Ergänzendes Material"
+input_path = base / "Audiodateien"
 output_path = base / "Hoerbeispiele"
 files = ["Trompete.wav", "Sprache_weiblich.wav", "Percussions.wav"]
 clip_db = np.arange(0.25, 10, 0.25)

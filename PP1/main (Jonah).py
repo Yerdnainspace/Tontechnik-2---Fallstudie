@@ -2,7 +2,7 @@
 
 Gruppenmitglieder: Jonah Fetahovic, Maximilian Falk Pitulle, Mario Contrino, Andrey Schaefer
 
-Die vier WAVs in 'Ergänzendes Material' sind zusätzliche Impulsantworten
+Die vier WAVs in 'Audiodateien' sind zusätzliche Impulsantworten
 Abhängigkeiten: numpy, matplotlib, scipy
 Erzeugte Signale werden nach dem Speichern automatisch abgespielt.
 """
@@ -178,7 +178,7 @@ plt.show()  # Diagrammfenster schließen, um mit den Hörbeispielen fortzufahren
 
 
 # 8. Optional: trockene Sprache und Musik mit dem Raumhall versehen
-# Beide WAV-Dateien werden im Unterordner "Ergänzendes Material" gesucht.
+# Beide WAV-Dateien werden im Unterordner "Audiodateien" gesucht.
 # Die dort vorhandenen anderen RIRs ersetzen keine Sprach-/Musikaufnahme.
 
 for dateiname in ["RIR_Dustbin1C.wav"]:

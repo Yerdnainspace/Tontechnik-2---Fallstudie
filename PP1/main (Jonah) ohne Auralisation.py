@@ -12,7 +12,7 @@ from scipy.io import wavfile
 
 projekt_ordner = Path(__file__).resolve().parent
 rir_datei = projekt_ordner / "RIR_C.wav"
-audio_ordner = projekt_ordner / "Ergänzendes Material"
+audio_ordner = projekt_ordner / "Audiodateien"
 
 raumvolumen = 6000                      # m³, gilt für RIR_C
 hoerabstaende = [5, 12]                 # m, nur für die STI-Näherung
