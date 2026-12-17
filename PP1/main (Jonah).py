@@ -155,7 +155,7 @@ abbildung, (diagramm_rir, diagramm_nachhall) = plt.subplots(1, 2, figsize=(12, 5
 diagramm_rir.plot(zeit_rir, impulsantwort)
 diagramm_rir.set_title("Raumimpulsantwort RIR_C")
 diagramm_rir.set_xlabel("Zeit / s")
-diagramm_rir.set_ylabel("Amplitude")
+diagramm_rir.set_ylabel("Amplitude / dBFS")
 diagramm_rir.grid(True)
 
 diagramm_nachhall.plot(zeit_analyse, energie_db, color="black", label="Schroeder-Kurve")
